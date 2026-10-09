@@ -25,7 +25,7 @@ Idéal pour trouver des usernames rares, clean, OG ou personnalisés avant qu’
 Clone le repository :
 
 ```bash
-git clone https://github.com/367w/Discord-Username-Checker.git
+git clone https://github.com/Hieratiques/Discord-Username-Checker.git
 cd Discord-Username-Checker
 ```
 
@@ -113,6 +113,6 @@ Si le projet t’aide :
 
 ## 👤 Auteur
 
-Développé par **Kaiz** 🚀
+Développé par **Hiera** 🚀
 
-Discord : `q354`
+Discord : `_ratelimit`
